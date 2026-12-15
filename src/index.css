@@ -38,7 +38,7 @@ html,
 body,
 #root {
   background: rgb(var(--ink));
-  font-family: 'Kanit', sans-serif;
+  font-family: 'Figtree', sans-serif; /* free near-match for Canva Sans */
 }
 
 /* ── Grey gradients. Every one fades to --ink at its edges, so stacked sections never show a seam. */
@@ -63,24 +63,22 @@ body,
     rgb(var(--ink));
 }
 
-/* Hero: dark teal top fading to slate, with a glossy light reflection (two soft white layers). */
+/* Hero: matches the Canva reference. Solid #012A2D for the top ~40%, then a smooth fade to
+   slate. Stops sampled from the reference; ends at ramp-500 so the white tagline stays readable. */
 .hero-gradient {
-  background:
-    radial-gradient(ellipse 55% 35% at 18% 0%, rgb(255 255 255 / 0.09), transparent 70%),
-    linear-gradient(112deg, transparent 38%, rgb(255 255 255 / 0.045) 50%, transparent 62%),
-    linear-gradient(
-      180deg,
-      rgb(var(--ramp-900)) 0%,
-      rgb(var(--ramp-900)) 32%,
-      rgb(var(--ramp-800)) 46%,
-      rgb(var(--ramp-700)) 66%,
-      rgb(var(--ramp-600)) 84%,
-      rgb(var(--ramp-500)) 100%
-    );
+  background: linear-gradient(
+    180deg,
+    rgb(var(--ramp-900)) 0%,
+    rgb(var(--ramp-900)) 40%,
+    rgb(var(--ramp-800)) 47%,
+    rgb(var(--ramp-700)) 58%,
+    rgb(var(--ramp-600)) 76%,
+    rgb(var(--ramp-500)) 100%
+  );
 }
-/* Photo strip under the hero: carries the slate back down to dark teal, so there is no seam. */
+/* Photo strip under the hero: starts at the hero's last colour (ramp-500) and fades back to dark teal, so there is no seam. */
 .marquee-gradient {
-  background: linear-gradient(180deg, rgb(var(--ramp-600)) 0%, rgb(var(--ramp-800)) 55%, rgb(var(--ramp-900)) 100%);
+  background: linear-gradient(180deg, rgb(var(--ramp-500)) 0%, rgb(var(--ramp-700)) 45%, rgb(var(--ramp-900)) 100%);
 }
 
 .hero-heading {

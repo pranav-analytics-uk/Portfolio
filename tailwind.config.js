@@ -3,7 +3,7 @@ export default {
   content: ['./index.html', './src/**/*.{ts,tsx}'],
   theme: {
     extend: {
-      fontFamily: { kanit: ['Kanit', 'sans-serif'] },
+      fontFamily: { sans: ['Figtree', 'sans-serif'] },
       // Palette lives in src/index.css (:root). Use these names, not hex codes.
       colors: {
         ink: 'rgb(var(--ink) / <alpha-value>)', // page background, dark text on light sections

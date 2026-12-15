@@ -1,7 +1,6 @@
 import FadeIn from './FadeIn';
 import IntroAvatar from './IntroAvatar';
 import ContactButton from './ContactButton';
-import WaveDivider from './WaveDivider';
 import { PROFILE } from '../data';
 
 const NAV_LINKS = [
@@ -14,7 +13,6 @@ const NAV_LINKS = [
 export default function HeroSection() {
   return (
     <section className="hero-gradient relative isolate flex h-screen flex-col" style={{ overflowX: 'clip' }}>
-      <WaveDivider />
       <FadeIn as="nav" delay={0} y={-20} className="flex justify-between px-6 pt-6 md:px-10 md:pt-8">
         {NAV_LINKS.map((link) => (
           <a
@@ -32,7 +30,7 @@ export default function HeroSection() {
           as="h1"
           delay={0.15}
           y={40}
-          className="hero-heading mt-6 w-full whitespace-nowrap text-center text-[13.5vw] font-black uppercase leading-none tracking-tight sm:mt-4 sm:text-[12.5vw] md:-mt-3 md:text-[13vw] lg:text-[14vw]"
+          className="hero-heading mt-6 w-full whitespace-nowrap text-center text-[12.8vw] font-black uppercase leading-none tracking-tight sm:mt-4 md:-mt-3"
         >
           Hi, i&apos;m {PROFILE.firstName}
         </FadeIn>
