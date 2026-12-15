@@ -2,17 +2,17 @@
 @tailwind components;
 @tailwind utilities;
 
-/* ── Palette: forest green + warm off-white. Change colours here; components use the
-      Tailwind names ink / ink-raised / paper / surface / charcoal / accent (tailwind.config.js).
-      Values are "R G B" so Tailwind opacity suffixes like text-paper/60 work. */
+/* ── Palette: based on CBRE's brand colours (sampled from cbre.com). Change colours here;
+      components use the Tailwind names ink / ink-raised / paper / surface / charcoal / accent
+      (tailwind.config.js). Values are "R G B" so opacity suffixes like text-paper/60 work. */
 :root {
-  --ink: 36 84 64;            /* #245440 deep forest green: page background */
-  --ink-raised: 30 70 54;     /* #1E4636 banners / raised panels */
-  --paper: 247 246 243;       /* #F7F6F3 warm off-white: text on green */
-  --surface: 247 246 243;     /* #F7F6F3 light sections (Experience) */
-  --charcoal: 37 37 37;       /* #252525 text on light sections */
-  --accent: 51 113 90;        /* #33715A forest green (reference) */
-  --accent-light: 75 140 117; /* #4B8C75 sage highlight */
+  --ink: 1 42 45;             /* #012A2D CBRE Dark Green: page background */
+  --ink-raised: 0 63 45;      /* #003F2D CBRE Green: banners / raised panels */
+  --paper: 255 255 255;       /* #FFFFFF white: text on green */
+  --surface: 223 230 229;     /* #DFE6E5 CBRE mint grey: light sections (Experience) */
+  --charcoal: 1 42 45;        /* #012A2D dark green: text on light sections */
+  --accent: 83 129 132;       /* #538184 CBRE Sage */
+  --accent-light: 202 209 211; /* #CAD1D3 CBRE Light Grey */
 }
 
 *,
@@ -31,7 +31,7 @@ body,
 }
 
 .hero-heading {
-  background: linear-gradient(180deg, #A9C4B6 0%, #F7F6F3 100%); /* sage → off-white */
+  background: linear-gradient(180deg, #CAD1D3 0%, #FFFFFF 100%); /* CBRE light grey → white */
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
