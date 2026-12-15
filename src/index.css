@@ -13,6 +13,7 @@
   --charcoal: 1 42 45;        /* #012A2D dark green: text on light sections */
   --accent: 83 129 132;       /* #538184 CBRE Sage */
   --accent-light: 202 209 211; /* #CAD1D3 CBRE Light Grey */
+  --grey: 67 82 84;           /* #435254 CBRE Dark Grey: gradient sheen */
 }
 
 *,
@@ -28,6 +29,28 @@ body,
 #root {
   background: rgb(var(--ink));
   font-family: 'Kanit', sans-serif;
+}
+
+/* ── Grey gradients. Every one fades to --ink at its edges, so stacked sections never show a seam. */
+/* Whole page: a grey glow behind the hero (top) and behind Contact (bottom). */
+.page-sheen {
+  background:
+    radial-gradient(1400px 900px at 50% 0, rgb(var(--grey) / 0.55), transparent 70%),
+    radial-gradient(1400px 900px at 50% 100%, rgb(var(--grey) / 0.45), transparent 70%),
+    rgb(var(--ink));
+}
+/* Dark sections: a soft grey light falling from the top edge. */
+.section-sheen {
+  background:
+    radial-gradient(ellipse 90% 55% at 50% 0, rgb(var(--grey) / 0.5), transparent 75%),
+    rgb(var(--ink));
+}
+/* Cards on dark sections: grey catching the top-left corner. Opaque (solid --ink underneath)
+   because the Hero Campaign cards stack on top of each other while scrolling. */
+.card-sheen {
+  background:
+    linear-gradient(155deg, rgb(var(--grey) / 0.55) 0%, transparent 55%),
+    rgb(var(--ink));
 }
 
 .hero-heading {

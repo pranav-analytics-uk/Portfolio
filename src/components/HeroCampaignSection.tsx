@@ -25,7 +25,7 @@ function PostCard({
   return (
     <div className="sticky top-20 flex h-[62vh] items-start justify-center sm:top-24 sm:h-[85vh] md:top-32">
       <motion.article
-        className={`relative w-full max-w-6xl origin-top border-2 border-paper bg-ink p-4 sm:p-6 md:p-8 ${RADIUS}`}
+        className={`relative w-full max-w-6xl origin-top border-2 border-paper card-sheen p-4 sm:p-6 md:p-8 ${RADIUS}`}
         style={{ scale, top: `${index * 28}px` }}
       >
         <div className="mb-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 px-2 sm:mb-6 sm:px-4">
@@ -92,7 +92,7 @@ export default function HeroCampaignSection() {
   return (
     <section
       id="hero-campaign"
-      className="relative z-10 -mt-10 rounded-t-[40px] bg-ink px-5 pb-20 pt-20 sm:-mt-12 sm:rounded-t-[50px] sm:px-8 sm:pt-24 md:-mt-14 md:rounded-t-[60px] md:px-10 md:pt-32"
+      className="relative z-10 -mt-10 rounded-t-[40px] section-sheen px-5 pb-20 pt-20 sm:-mt-12 sm:rounded-t-[50px] sm:px-8 sm:pt-24 md:-mt-14 md:rounded-t-[60px] md:px-10 md:pt-32"
     >
       <FadeIn className="mb-6 text-center text-xs font-medium uppercase tracking-[0.3em] text-paper/70 sm:text-sm">
         IMC Work · TECNO Mobile India · #TECNOHeroes
@@ -111,7 +111,7 @@ export default function HeroCampaignSection() {
           <MagnifyItem key={c.label} className="h-full">
           <FadeIn
             delay={0.1 + i * 0.1}
-            className="h-full rounded-[28px] border-2 border-paper/20 bg-ink p-6 text-left md:rounded-[36px] md:p-8"
+            className="h-full rounded-[28px] border-2 border-paper/20 card-sheen p-6 text-left md:rounded-[36px] md:p-8"
           >
             <p className="mb-3 text-xs font-medium uppercase tracking-[0.25em] text-paper/60 sm:text-sm">
               {String(i + 1).padStart(2, '0')} · {c.label}

@@ -39,7 +39,7 @@ export default function ContactSection() {
             <a
               href={href}
               {...(href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-              className="group flex h-full items-center gap-4 rounded-[28px] border-2 border-paper/30 px-6 py-5 text-left text-paper sm:flex-col sm:gap-3 sm:rounded-[32px] sm:px-5 sm:py-8 sm:text-center transition-colors duration-200 hover:border-paper hover:bg-paper/5"
+              className="group flex h-full items-center gap-4 rounded-[28px] border-2 border-paper/30 card-sheen px-6 py-5 text-left text-paper sm:flex-col sm:gap-3 sm:rounded-[32px] sm:px-5 sm:py-8 sm:text-center transition-colors duration-200 hover:border-paper hover:bg-paper/5"
             >
               <Icon className="h-6 w-6 shrink-0 transition-transform duration-200 group-hover:scale-110" />
               <span className="flex min-w-0 flex-col gap-1 sm:items-center sm:gap-3">

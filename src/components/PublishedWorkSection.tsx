@@ -65,7 +65,7 @@ function Subheading({ children, note }: { children: React.ReactNode; note: strin
 
 export default function PublishedWorkSection() {
   return (
-    <section id="work" className="bg-ink px-5 py-20 sm:px-8 sm:py-24 md:px-10 md:py-32">
+    <section id="work" className="section-sheen px-5 py-20 sm:px-8 sm:py-24 md:px-10 md:py-32">
       <FadeIn
         as="h2"
         y={40}

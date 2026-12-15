@@ -52,7 +52,7 @@ export default function MarqueeSection() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="overflow-hidden bg-ink pb-10 pt-24 sm:pt-32 md:pt-40">
+    <section ref={sectionRef} className="overflow-hidden section-sheen pb-10 pt-24 sm:pt-32 md:pt-40">
       {/* Rows start shifted back by one image set so neither edge ever shows a gap */}
       <div className="flex flex-col gap-3">
         <Row images={ROW_1} transform={`translateX(calc(${offset - 200}px - 33.333%))`} />

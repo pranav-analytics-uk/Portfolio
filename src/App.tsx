@@ -9,7 +9,7 @@ import ConsentBanner from './components/ConsentBanner';
 
 export default function App() {
   return (
-    <main style={{ background: 'rgb(var(--ink))', overflowX: 'clip' }}>
+    <main className="page-sheen" style={{ overflowX: 'clip' }}>
       <HeroSection />
       <MarqueeSection />
       <AboutSection />
