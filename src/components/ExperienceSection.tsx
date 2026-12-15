@@ -2,7 +2,7 @@ import FadeIn from './FadeIn';
 import { MagnifyGroup, MagnifyItem } from './Magnify';
 import { CERTIFICATIONS, EDUCATION, EXPERIENCE, SKILLS } from '../data';
 
-const BORDER = '1px solid rgb(var(--ink) / 0.15)';
+const BORDER = '1px solid rgb(var(--charcoal) / 0.15)';
 
 export default function ExperienceSection() {
   return (
@@ -13,7 +13,7 @@ export default function ExperienceSection() {
       <FadeIn
         as="h2"
         y={40}
-        className="mb-16 text-center font-black uppercase leading-none tracking-tight text-ink sm:mb-20 md:mb-28"
+        className="mb-16 text-center font-black uppercase leading-none tracking-tight text-charcoal sm:mb-20 md:mb-28"
         style={{ fontSize: 'clamp(3rem, 12vw, 160px)' }}
       >
         Experience
@@ -29,12 +29,12 @@ export default function ExperienceSection() {
             style={{ borderTop: BORDER, borderBottom: i === EXPERIENCE.length - 1 ? BORDER : undefined }}
           >
             <span
-              className="shrink-0 font-black leading-none text-ink"
+              className="shrink-0 font-black leading-none text-charcoal"
               style={{ fontSize: 'clamp(3rem, 10vw, 140px)' }}
             >
               {String(i + 1).padStart(2, '0')}
             </span>
-            <div className="flex flex-col gap-2 text-ink sm:pt-1 md:pt-3">
+            <div className="flex flex-col gap-2 text-charcoal sm:pt-1 md:pt-3">
               <span className="text-xs font-medium uppercase tracking-widest opacity-50 sm:text-sm">
                 {job.company} · {job.period} · {job.place}
               </span>
@@ -53,7 +53,7 @@ export default function ExperienceSection() {
         ))}
         </MagnifyGroup>
 
-        <FadeIn className="mt-16 text-ink sm:mt-20 md:mt-24">
+        <FadeIn className="mt-16 text-charcoal sm:mt-20 md:mt-24">
           <h3 className="mb-6 font-black uppercase" style={{ fontSize: 'clamp(1.5rem, 3vw, 2.5rem)' }}>
             Skills &amp; Tools
           </h3>
@@ -66,7 +66,7 @@ export default function ExperienceSection() {
                     <MagnifyItem
                       as="li"
                       key={s}
-                      className="rounded-full border border-ink/20 bg-white/70 px-3.5 py-1.5 text-sm font-medium text-ink"
+                      className="rounded-full border border-charcoal/20 bg-white/70 px-3.5 py-1.5 text-sm font-medium text-charcoal"
                     >
                       {s}
                     </MagnifyItem>
@@ -77,7 +77,7 @@ export default function ExperienceSection() {
           </div>
         </FadeIn>
 
-        <div className="mt-16 grid gap-12 text-ink sm:mt-20 md:grid-cols-2">
+        <div className="mt-16 grid gap-12 text-charcoal sm:mt-20 md:grid-cols-2">
           <FadeIn>
             <h3 className="mb-6 font-black uppercase" style={{ fontSize: 'clamp(1.5rem, 3vw, 2.5rem)' }}>
               Education

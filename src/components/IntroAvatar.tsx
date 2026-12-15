@@ -186,11 +186,11 @@ export default function IntroAvatar() {
           className="relative aspect-square w-[86vw] max-w-[430px] sm:max-w-none"
           style={desktopBox ? { width: desktopBox.size } : undefined}
         >
-          {/* Soft copper glow behind the face that breathes while he speaks */}
+          {/* Soft green glow behind the face that breathes while he speaks */}
           <motion.span
             aria-hidden="true"
             className="pointer-events-none absolute inset-[14%] -z-10 rounded-full blur-3xl"
-            style={{ background: 'radial-gradient(circle, rgb(var(--copper) / 0.5), rgb(var(--copper-deep) / 0.25) 55%, transparent 75%)' }}
+            style={{ background: 'radial-gradient(circle, rgb(var(--accent-light) / 0.55), rgb(var(--accent) / 0.25) 55%, transparent 75%)' }}
             animate={state === 'playing' ? { opacity: [0.35, 0.7, 0.35], scale: [0.95, 1.05, 0.95] } : { opacity: 0.18, scale: 1 }}
             transition={state === 'playing' ? { duration: 1.6, repeat: Infinity, ease: 'easeInOut' } : { duration: 0.8 }}
           />

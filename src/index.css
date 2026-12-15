@@ -2,17 +2,17 @@
 @tailwind components;
 @tailwind utilities;
 
-/* ── Palette: warm charcoal + copper. Change colours here; components use the
-      Tailwind names ink / ink-raised / paper / copper (see tailwind.config.js).
+/* ── Palette: forest green + warm off-white. Change colours here; components use the
+      Tailwind names ink / ink-raised / paper / surface / charcoal / accent (tailwind.config.js).
       Values are "R G B" so Tailwind opacity suffixes like text-paper/60 work. */
 :root {
-  --ink: 18 16 16;          /* #121010 warm charcoal: page background */
-  --ink-raised: 28 25 23;   /* #1C1917 banners / raised panels */
-  --paper: 237 230 222;     /* #EDE6DE warm off-white: text, light sections */
-  --surface: 248 244 238;  /* #F8F4EE warm cream: light sections (Experience) */
-  --copper: 200 116 47;     /* #C8742F accent */
-  --copper-deep: 138 74 31; /* #8A4A1F darker copper for gradients */
-  --copper-light: 227 161 92; /* #E3A15C highlight */
+  --ink: 36 84 64;            /* #245440 deep forest green: page background */
+  --ink-raised: 30 70 54;     /* #1E4636 banners / raised panels */
+  --paper: 247 246 243;       /* #F7F6F3 warm off-white: text on green */
+  --surface: 247 246 243;     /* #F7F6F3 light sections (Experience) */
+  --charcoal: 37 37 37;       /* #252525 text on light sections */
+  --accent: 51 113 90;        /* #33715A forest green (reference) */
+  --accent-light: 75 140 117; /* #4B8C75 sage highlight */
 }
 
 *,
@@ -31,7 +31,7 @@ body,
 }
 
 .hero-heading {
-  background: linear-gradient(180deg, #7A6E66 0%, #E3D3C3 100%); /* warm grey → sand */
+  background: linear-gradient(180deg, #A9C4B6 0%, #F7F6F3 100%); /* sage → off-white */
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;

@@ -10,7 +10,7 @@ export default function CvButton(_props: { placement: string }) {
     <a
       href={asset(PROFILE.cv)}
       download="Pranav_Raj_Singh_CV.pdf"
-      className="inline-flex items-center gap-2.5 whitespace-nowrap rounded-full px-8 py-3 text-xs font-medium uppercase tracking-widest text-paper transition-transform duration-200 hover:scale-[1.03] sm:px-10 sm:py-3.5 sm:text-sm md:px-12 md:py-4 md:text-base"
+      className="inline-flex items-center gap-2.5 whitespace-nowrap rounded-full px-8 py-3 text-xs font-medium uppercase tracking-widest transition-transform duration-200 hover:scale-[1.03] sm:px-10 sm:py-3.5 sm:text-sm md:px-12 md:py-4 md:text-base"
       style={GRADIENT_BUTTON}
     >
       <Download className="h-4 w-4" />

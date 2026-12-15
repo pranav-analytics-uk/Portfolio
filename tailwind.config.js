@@ -10,7 +10,8 @@ export default {
         'ink-raised': 'rgb(var(--ink-raised) / <alpha-value>)', // cards / banners on the dark page
         paper: 'rgb(var(--paper) / <alpha-value>)', // main text on dark, light section backgrounds
         surface: 'rgb(var(--surface) / <alpha-value>)', // light section background
-        copper: 'rgb(var(--copper) / <alpha-value>)', // accent
+        charcoal: 'rgb(var(--charcoal) / <alpha-value>)', // text on light sections
+        accent: 'rgb(var(--accent) / <alpha-value>)', // forest green accent
       },
     },
   },
