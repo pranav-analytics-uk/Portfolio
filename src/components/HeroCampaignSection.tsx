@@ -25,7 +25,7 @@ function PostCard({
   return (
     <div className="sticky top-20 flex h-[62vh] items-start justify-center sm:top-24 sm:h-[85vh] md:top-32">
       <motion.article
-        className={`relative w-full max-w-6xl origin-top border-2 border-[#D7E2EA] bg-[#0C0C0C] p-4 sm:p-6 md:p-8 ${RADIUS}`}
+        className={`relative w-full max-w-6xl origin-top border-2 border-paper bg-ink p-4 sm:p-6 md:p-8 ${RADIUS}`}
         style={{ scale, top: `${index * 28}px` }}
       >
         <div className="mb-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 px-2 sm:mb-6 sm:px-4">
@@ -34,26 +34,26 @@ function PostCard({
               {String(index + 1).padStart(2, '0')}
             </span>
             <div className="flex flex-col gap-1">
-              <span className="text-xs font-light uppercase tracking-widest text-[#D7E2EA]/60 sm:text-sm">
+              <span className="text-xs font-light uppercase tracking-widest text-paper/60 sm:text-sm">
                 {post.subject} · {post.device}
               </span>
-              <h3 className="font-medium uppercase text-[#D7E2EA]" style={{ fontSize: 'clamp(1rem, 2vw, 1.8rem)' }}>
+              <h3 className="font-medium uppercase text-paper" style={{ fontSize: 'clamp(1rem, 2vw, 1.8rem)' }}>
                 {post.title}
               </h3>
             </div>
           </div>
-          <div className="flex gap-6 text-right text-[#D7E2EA]">
+          <div className="flex gap-6 text-right text-paper">
             <div>
               <p className="font-black leading-none" style={{ fontSize: 'clamp(1.25rem, 2.4vw, 2rem)' }}>
                 {post.likes}
               </p>
-              <p className="text-[11px] uppercase tracking-widest text-[#D7E2EA]/60 sm:text-xs">likes</p>
+              <p className="text-[11px] uppercase tracking-widest text-paper/60 sm:text-xs">likes</p>
             </div>
             <div>
               <p className="font-black leading-none" style={{ fontSize: 'clamp(1.25rem, 2.4vw, 2rem)' }}>
                 {post.date.replace(' 2025', '')}
               </p>
-              <p className="text-[11px] uppercase tracking-widest text-[#D7E2EA]/60 sm:text-xs">2025</p>
+              <p className="text-[11px] uppercase tracking-widest text-paper/60 sm:text-xs">2025</p>
             </div>
           </div>
         </div>
@@ -73,7 +73,7 @@ function PostCard({
             loading="lazy"
             className="mx-auto block max-h-[58vh] w-full rounded-[24px] object-contain transition-opacity duration-300 group-hover:opacity-90 sm:rounded-[32px] md:rounded-[40px]"
           />
-          <span className="absolute bottom-2 right-2 flex items-center gap-1.5 rounded-full bg-[#0C0C0C]/85 px-3 py-1.5 text-[11px] font-medium uppercase tracking-widest text-[#D7E2EA] shadow-lg backdrop-blur transition-transform duration-200 group-hover:scale-105 sm:bottom-5 sm:right-5 sm:gap-2 sm:px-4 sm:py-2 sm:text-sm">
+          <span className="absolute bottom-2 right-2 flex items-center gap-1.5 rounded-full bg-ink/85 px-3 py-1.5 text-[11px] font-medium uppercase tracking-widest text-paper shadow-lg backdrop-blur transition-transform duration-200 group-hover:scale-105 sm:bottom-5 sm:right-5 sm:gap-2 sm:px-4 sm:py-2 sm:text-sm">
             <Instagram className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
             <span className="sm:hidden">View</span>
             <span className="hidden sm:inline">{post.url ? 'View post' : 'View on Instagram'}</span>
@@ -92,9 +92,9 @@ export default function HeroCampaignSection() {
   return (
     <section
       id="hero-campaign"
-      className="relative z-10 -mt-10 rounded-t-[40px] bg-[#0C0C0C] px-5 pb-20 pt-20 sm:-mt-12 sm:rounded-t-[50px] sm:px-8 sm:pt-24 md:-mt-14 md:rounded-t-[60px] md:px-10 md:pt-32"
+      className="relative z-10 -mt-10 rounded-t-[40px] bg-ink px-5 pb-20 pt-20 sm:-mt-12 sm:rounded-t-[50px] sm:px-8 sm:pt-24 md:-mt-14 md:rounded-t-[60px] md:px-10 md:pt-32"
     >
-      <FadeIn className="mb-6 text-center text-xs font-medium uppercase tracking-[0.3em] text-[#D7E2EA]/70 sm:text-sm">
+      <FadeIn className="mb-6 text-center text-xs font-medium uppercase tracking-[0.3em] text-paper/70 sm:text-sm">
         IMC Work · TECNO Mobile India · #TECNOHeroes
       </FadeIn>
       <FadeIn
@@ -111,12 +111,12 @@ export default function HeroCampaignSection() {
           <MagnifyItem key={c.label} className="h-full">
           <FadeIn
             delay={0.1 + i * 0.1}
-            className="h-full rounded-[28px] border-2 border-[#D7E2EA]/20 bg-[#0C0C0C] p-6 text-left md:rounded-[36px] md:p-8"
+            className="h-full rounded-[28px] border-2 border-paper/20 bg-ink p-6 text-left md:rounded-[36px] md:p-8"
           >
-            <p className="mb-3 text-xs font-medium uppercase tracking-[0.25em] text-[#D7E2EA]/60 sm:text-sm">
+            <p className="mb-3 text-xs font-medium uppercase tracking-[0.25em] text-paper/60 sm:text-sm">
               {String(i + 1).padStart(2, '0')} · {c.label}
             </p>
-            <p className="font-light leading-relaxed text-[#D7E2EA]" style={{ fontSize: 'clamp(0.95rem, 1.3vw, 1.1rem)' }}>
+            <p className="font-light leading-relaxed text-paper" style={{ fontSize: 'clamp(0.95rem, 1.3vw, 1.1rem)' }}>
               {c.text}
             </p>
           </FadeIn>
@@ -127,7 +127,7 @@ export default function HeroCampaignSection() {
         {CHANNELS.map((c) => (
           <span
             key={c}
-            className="rounded-full border border-[#D7E2EA]/40 px-4 py-1.5 text-xs font-medium uppercase tracking-widest text-[#D7E2EA] sm:text-sm"
+            className="rounded-full border border-paper/40 px-4 py-1.5 text-xs font-medium uppercase tracking-widest text-paper sm:text-sm"
           >
             {c}
           </span>

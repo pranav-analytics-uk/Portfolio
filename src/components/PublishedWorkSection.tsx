@@ -8,7 +8,7 @@ function YouTubeEmbed({ id, title }: { id: string; title: string }) {
   // Show a thumbnail until clicked, so eight players don't load up front.
   const [playing, setPlaying] = useState(false);
   return (
-    <div className="relative aspect-video w-full overflow-hidden rounded-[24px] border-2 border-[#D7E2EA]/30 bg-black sm:rounded-[32px]">
+    <div className="relative aspect-video w-full overflow-hidden rounded-[24px] border-2 border-paper/30 bg-black sm:rounded-[32px]">
       {playing ? (
         <iframe
           className="absolute inset-0 h-full w-full"
@@ -29,7 +29,7 @@ function YouTubeEmbed({ id, title }: { id: string; title: string }) {
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
           />
           <span className="absolute inset-0 flex items-center justify-center bg-black/25 transition-colors group-hover:bg-black/10">
-            <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white/90 text-[#0C0C0C] shadow-lg sm:h-16 sm:w-16">
+            <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white/90 text-ink shadow-lg sm:h-16 sm:w-16">
               <Play className="ml-1 h-6 w-6 fill-current" />
             </span>
           </span>
@@ -46,7 +46,7 @@ const SWIPE_ITEM = 'flex shrink-0 snap-center flex-col gap-3 sm:w-auto';
 
 function SwipeHint() {
   return (
-    <p className="-mt-4 mb-6 flex items-center gap-2 text-xs font-light uppercase tracking-widest text-[#D7E2EA]/50 sm:hidden">
+    <p className="-mt-4 mb-6 flex items-center gap-2 text-xs font-light uppercase tracking-widest text-paper/50 sm:hidden">
       Swipe <ArrowRight className="h-3.5 w-3.5" />
     </p>
   );
@@ -54,18 +54,18 @@ function SwipeHint() {
 
 function Subheading({ children, note }: { children: React.ReactNode; note: string }) {
   return (
-    <FadeIn className="mb-8 flex flex-wrap items-end justify-between gap-2 border-b border-[#D7E2EA]/20 pb-4 sm:mb-10">
-      <h3 className="font-black uppercase text-[#D7E2EA]" style={{ fontSize: 'clamp(1.5rem, 3.5vw, 3rem)' }}>
+    <FadeIn className="mb-8 flex flex-wrap items-end justify-between gap-2 border-b border-paper/20 pb-4 sm:mb-10">
+      <h3 className="font-black uppercase text-paper" style={{ fontSize: 'clamp(1.5rem, 3.5vw, 3rem)' }}>
         {children}
       </h3>
-      <span className="text-xs font-light uppercase tracking-widest text-[#D7E2EA]/60 sm:text-sm">{note}</span>
+      <span className="text-xs font-light uppercase tracking-widest text-paper/60 sm:text-sm">{note}</span>
     </FadeIn>
   );
 }
 
 export default function PublishedWorkSection() {
   return (
-    <section id="work" className="bg-[#0C0C0C] px-5 py-20 sm:px-8 sm:py-24 md:px-10 md:py-32">
+    <section id="work" className="bg-ink px-5 py-20 sm:px-8 sm:py-24 md:px-10 md:py-32">
       <FadeIn
         as="h2"
         y={40}
@@ -83,8 +83,8 @@ export default function PublishedWorkSection() {
             <FadeIn key={f.id} delay={(i % 3) * 0.1} className={SWIPE_ITEM + ' w-[85%]'}>
               <YouTubeEmbed id={f.id} title={f.title} />
               <div className="px-2">
-                <p className="text-xs font-light uppercase tracking-widest text-[#D7E2EA]/60">{f.series}</p>
-                <p className="font-medium uppercase text-[#D7E2EA]">{f.title}</p>
+                <p className="text-xs font-light uppercase tracking-widest text-paper/60">{f.series}</p>
+                <p className="font-medium uppercase text-paper">{f.title}</p>
               </div>
             </FadeIn>
           ))}
@@ -96,7 +96,7 @@ export default function PublishedWorkSection() {
           <div className={SWIPE_ROW + ' sm:grid-cols-2 lg:grid-cols-4'}>
             {REELS.map((r, i) => (
               <FadeIn key={r.url} delay={(i % 4) * 0.08} className={SWIPE_ITEM + ' w-[80%]'}>
-                <div className="overflow-hidden rounded-[24px] border-2 border-[#D7E2EA]/30 bg-white">
+                <div className="overflow-hidden rounded-[24px] border-2 border-paper/30 bg-white">
                   <iframe
                     src={`${r.url}embed/`}
                     title={`${r.brand}: ${r.title}`}
@@ -109,11 +109,11 @@ export default function PublishedWorkSection() {
                   href={r.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-2 text-[#D7E2EA] transition-opacity hover:opacity-70"
+                  className="flex items-center gap-2 px-2 text-paper transition-opacity hover:opacity-70"
                 >
                   <Instagram className="h-4 w-4 shrink-0" />
                   <span className="text-sm">
-                    <span className="font-light uppercase tracking-widest text-[#D7E2EA]/60">{r.brand}</span>
+                    <span className="font-light uppercase tracking-widest text-paper/60">{r.brand}</span>
                     <br />
                     <span className="font-medium uppercase">{r.title}</span>
                   </span>

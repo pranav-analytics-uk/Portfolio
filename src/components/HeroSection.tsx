@@ -18,7 +18,7 @@ export default function HeroSection() {
           <a
             key={link.label}
             href={link.href}
-            className="-my-2 py-2 text-sm font-medium uppercase tracking-wider text-[#D7E2EA] transition-opacity duration-200 hover:opacity-70 md:text-lg lg:text-[1.4rem]"
+            className="-my-2 py-2 text-sm font-medium uppercase tracking-wider text-paper transition-opacity duration-200 hover:opacity-70 md:text-lg lg:text-[1.4rem]"
           >
             {link.label}
           </a>
@@ -42,7 +42,7 @@ export default function HeroSection() {
       <div className="pointer-events-none relative z-20 mt-auto flex items-end justify-between gap-4 px-6 pb-7 sm:pb-8 md:px-10 md:pb-10 [&>*]:pointer-events-auto">
         <FadeIn delay={0.35} y={20}>
           <p
-            className="max-w-[200px] font-light uppercase leading-snug tracking-wide text-[#D7E2EA] sm:max-w-[220px] md:max-w-[280px]"
+            className="max-w-[200px] font-light uppercase leading-snug tracking-wide text-paper sm:max-w-[220px] md:max-w-[280px]"
             style={{ fontSize: 'clamp(0.75rem, 1.4vw, 1.5rem)' }}
           >
             {PROFILE.tagline}

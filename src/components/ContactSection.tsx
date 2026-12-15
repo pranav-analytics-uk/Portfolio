@@ -14,7 +14,7 @@ export default function ContactSection() {
   return (
     <section
       id="contact"
-      className="flex flex-col items-center gap-10 border-t border-[#D7E2EA]/10 px-5 pb-12 pt-24 text-center sm:px-8 md:px-10 md:pt-32"
+      className="flex flex-col items-center gap-10 border-t border-paper/10 px-5 pb-12 pt-24 text-center sm:px-8 md:px-10 md:pt-32"
     >
       <FadeIn
         as="h2"
@@ -24,11 +24,11 @@ export default function ContactSection() {
       >
         Let&apos;s talk
       </FadeIn>
-      <FadeIn delay={0.1} className="flex flex-col items-center gap-3 text-[#D7E2EA]">
+      <FadeIn delay={0.1} className="flex flex-col items-center gap-3 text-paper">
         <p className="font-light uppercase tracking-wide" style={{ fontSize: 'clamp(1rem, 1.8vw, 1.35rem)' }}>
           {PROFILE.availability}
         </p>
-        <p className="flex items-center gap-2 text-sm font-light uppercase tracking-widest text-[#D7E2EA]/60">
+        <p className="flex items-center gap-2 text-sm font-light uppercase tracking-widest text-paper/60">
           <MapPin className="h-4 w-4" /> {PROFILE.location}
         </p>
       </FadeIn>
@@ -39,11 +39,11 @@ export default function ContactSection() {
             <a
               href={href}
               {...(href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-              className="group flex h-full items-center gap-4 rounded-[28px] border-2 border-[#D7E2EA]/30 px-6 py-5 text-left text-[#D7E2EA] sm:flex-col sm:gap-3 sm:rounded-[32px] sm:px-5 sm:py-8 sm:text-center transition-colors duration-200 hover:border-[#D7E2EA] hover:bg-[#D7E2EA]/5"
+              className="group flex h-full items-center gap-4 rounded-[28px] border-2 border-paper/30 px-6 py-5 text-left text-paper sm:flex-col sm:gap-3 sm:rounded-[32px] sm:px-5 sm:py-8 sm:text-center transition-colors duration-200 hover:border-paper hover:bg-paper/5"
             >
               <Icon className="h-6 w-6 shrink-0 transition-transform duration-200 group-hover:scale-110" />
               <span className="flex min-w-0 flex-col gap-1 sm:items-center sm:gap-3">
-                <span className="text-xs font-light uppercase tracking-widest text-[#D7E2EA]/60">{label}</span>
+                <span className="text-xs font-light uppercase tracking-widest text-paper/60">{label}</span>
                 <span className="break-all font-medium" style={{ fontSize: 'clamp(0.9rem, 1.4vw, 1.1rem)' }}>
                   {value}
                 </span>
@@ -57,7 +57,7 @@ export default function ContactSection() {
         <ContactButton href={`mailto:${PROFILE.email}`} label="Email me" />
       </FadeIn>
 
-      <footer className="mt-12 flex w-full max-w-7xl flex-col-reverse items-center justify-between gap-6 sm:mt-16 sm:flex-row sm:flex-wrap sm:gap-4 text-xs uppercase tracking-widest text-[#D7E2EA]/50">
+      <footer className="mt-12 flex w-full max-w-7xl flex-col-reverse items-center justify-between gap-6 sm:mt-16 sm:flex-row sm:flex-wrap sm:gap-4 text-xs uppercase tracking-widest text-paper/50">
         <span className="flex items-center gap-4">
           © 2026 {PROFILE.name}
           {analyticsEnabled && (

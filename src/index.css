@@ -2,6 +2,19 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ── Palette: warm charcoal + copper. Change colours here; components use the
+      Tailwind names ink / ink-raised / paper / copper (see tailwind.config.js).
+      Values are "R G B" so Tailwind opacity suffixes like text-paper/60 work. */
+:root {
+  --ink: 18 16 16;          /* #121010 warm charcoal: page background */
+  --ink-raised: 28 25 23;   /* #1C1917 banners / raised panels */
+  --paper: 237 230 222;     /* #EDE6DE warm off-white: text, light sections */
+  --surface: 248 244 238;  /* #F8F4EE warm cream: light sections (Experience) */
+  --copper: 200 116 47;     /* #C8742F accent */
+  --copper-deep: 138 74 31; /* #8A4A1F darker copper for gradients */
+  --copper-light: 227 161 92; /* #E3A15C highlight */
+}
+
 *,
 *::before,
 *::after {
@@ -13,12 +26,12 @@
 html,
 body,
 #root {
-  background: #0c0c0c;
+  background: rgb(var(--ink));
   font-family: 'Kanit', sans-serif;
 }
 
 .hero-heading {
-  background: linear-gradient(180deg, #646973 0%, #bbccd7 100%);
+  background: linear-gradient(180deg, #7A6E66 0%, #E3D3C3 100%); /* warm grey → sand */
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;

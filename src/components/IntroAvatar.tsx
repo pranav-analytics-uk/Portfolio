@@ -186,11 +186,11 @@ export default function IntroAvatar() {
           className="relative aspect-square w-[86vw] max-w-[430px] sm:max-w-none"
           style={desktopBox ? { width: desktopBox.size } : undefined}
         >
-          {/* Soft purple glow behind the face that breathes while he speaks */}
+          {/* Soft copper glow behind the face that breathes while he speaks */}
           <motion.span
             aria-hidden="true"
             className="pointer-events-none absolute inset-[14%] -z-10 rounded-full blur-3xl"
-            style={{ background: 'radial-gradient(circle, rgba(182,0,168,0.55), rgba(118,33,176,0.25) 55%, transparent 75%)' }}
+            style={{ background: 'radial-gradient(circle, rgb(var(--copper) / 0.5), rgb(var(--copper-deep) / 0.25) 55%, transparent 75%)' }}
             animate={state === 'playing' ? { opacity: [0.35, 0.7, 0.35], scale: [0.95, 1.05, 0.95] } : { opacity: 0.18, scale: 1 }}
             transition={state === 'playing' ? { duration: 1.6, repeat: Infinity, ease: 'easeInOut' } : { duration: 0.8 }}
           />
@@ -221,7 +221,7 @@ export default function IntroAvatar() {
         <button
           type="button"
           onClick={() => (state === 'playing' && !muted ? stop() : start('label', true))}
-          className="absolute bottom-[16%] right-[2%] flex items-center gap-1.5 whitespace-nowrap rounded-full border border-[#D7E2EA]/40 bg-[#0C0C0C]/70 px-3 py-1 text-[10px] font-medium uppercase tracking-widest text-[#D7E2EA] backdrop-blur transition-colors hover:bg-[#D7E2EA]/10 sm:text-xs"
+          className="absolute bottom-[16%] right-[2%] flex items-center gap-1.5 whitespace-nowrap rounded-full border border-paper/40 bg-ink/70 px-3 py-1 text-[10px] font-medium uppercase tracking-widest text-paper backdrop-blur transition-colors hover:bg-paper/10 sm:text-xs"
         >
           {state === 'playing' && !muted ? (
             <>
@@ -267,7 +267,7 @@ export default function IntroAvatar() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -4 }}
               transition={{ duration: 0.2 }}
-              className={`rounded-2xl ${side ? "max-w-[22rem] rounded-bl-md text-left" : "max-w-full text-center md:max-w-[60vw]"} bg-[#0C0C0C]/75 px-4 py-2 font-medium text-white backdrop-blur`}
+              className={`rounded-2xl ${side ? "max-w-[22rem] rounded-bl-md text-left" : "max-w-full text-center md:max-w-[60vw]"} bg-ink/75 px-4 py-2 font-medium text-paper backdrop-blur`}
               style={{ fontSize: 'clamp(0.95rem, 1.6vw, 1.35rem)' }}
             >
               {caption}
@@ -280,7 +280,7 @@ export default function IntroAvatar() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
-              className="flex items-center gap-1.5 rounded-full border border-[#D7E2EA]/30 bg-[#0C0C0C]/70 px-3 py-1 text-[10px] font-medium uppercase tracking-widest text-[#D7E2EA] backdrop-blur sm:text-xs"
+              className="flex items-center gap-1.5 rounded-full border border-paper/30 bg-ink/70 px-3 py-1 text-[10px] font-medium uppercase tracking-widest text-paper backdrop-blur sm:text-xs"
             >
               <Volume2 className="h-3.5 w-3.5" /> Click anywhere for sound
             </motion.p>

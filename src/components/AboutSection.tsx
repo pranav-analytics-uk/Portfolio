@@ -26,7 +26,7 @@ export default function AboutSection() {
           duration={0.9}
           className={`pointer-events-none absolute hidden opacity-70 sm:block ${d.className}`}
         >
-          <img src={heroPhotoSmall(d.n)} alt="" className="h-auto w-full rounded-2xl border border-[#D7E2EA]/30 md:rounded-3xl" />
+          <img src={heroPhotoSmall(d.n)} alt="" className="h-auto w-full rounded-2xl border border-paper/30 md:rounded-3xl" />
         </FadeIn>
       ))}
 
@@ -43,7 +43,7 @@ export default function AboutSection() {
           </FadeIn>
           <AnimatedText
             text={PROFILE.about}
-            className="max-w-[600px] text-center font-medium leading-relaxed text-[#D7E2EA]"
+            className="max-w-[600px] text-center font-medium leading-relaxed text-paper"
             style={{ fontSize: 'clamp(1rem, 2vw, 1.35rem)' }}
           />
         </div>
@@ -54,7 +54,7 @@ export default function AboutSection() {
               <span className="hero-heading font-black leading-none" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>
                 {s.value}
               </span>
-              <span className="mt-2 max-w-[180px] text-xs font-light uppercase tracking-wider text-[#D7E2EA]/70 sm:text-sm">
+              <span className="mt-2 max-w-[180px] text-xs font-light uppercase tracking-wider text-paper/70 sm:text-sm">
                 {s.label}
               </span>
             </FadeIn>
@@ -68,7 +68,7 @@ export default function AboutSection() {
         <div className="absolute inset-x-0 bottom-4 z-10 flex justify-center sm:bottom-16 lg:bottom-20">
           <FadeIn delay={0.2} className="flex flex-col items-center gap-2 text-center sm:gap-4">
             <p
-              className="font-light uppercase tracking-widest text-[#D7E2EA]/70"
+              className="font-light uppercase tracking-widest text-paper/70"
               style={{ fontSize: 'clamp(0.7rem, 1.1vw, 0.95rem)' }}
             >
               Full CV · PDF
