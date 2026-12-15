@@ -1,6 +1,7 @@
 import FadeIn from './FadeIn';
 import IntroAvatar from './IntroAvatar';
 import ContactButton from './ContactButton';
+import WaveDivider from './WaveDivider';
 import { PROFILE } from '../data';
 
 const NAV_LINKS = [
@@ -12,7 +13,8 @@ const NAV_LINKS = [
 
 export default function HeroSection() {
   return (
-    <section className="relative flex h-screen flex-col" style={{ overflowX: 'clip' }}>
+    <section className="hero-gradient relative isolate flex h-screen flex-col" style={{ overflowX: 'clip' }}>
+      <WaveDivider />
       <FadeIn as="nav" delay={0} y={-20} className="flex justify-between px-6 pt-6 md:px-10 md:pt-8">
         {NAV_LINKS.map((link) => (
           <a

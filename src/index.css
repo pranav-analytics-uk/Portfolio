@@ -9,11 +9,21 @@
   --ink: 1 42 45;             /* #012A2D CBRE Dark Green: page background */
   --ink-raised: 0 63 45;      /* #003F2D CBRE Green: banners / raised panels */
   --paper: 255 255 255;       /* #FFFFFF white: text on green */
-  --surface: 223 230 229;     /* #DFE6E5 CBRE mint grey: light sections (Experience) */
+  --surface: 243 244 244;     /* #F3F4F4 ramp-50: light sections (Experience) */
   --charcoal: 1 42 45;        /* #012A2D dark green: text on light sections */
   --accent: 83 129 132;       /* #538184 CBRE Sage */
   --accent-light: 202 209 211; /* #CAD1D3 CBRE Light Grey */
-  --grey: 67 82 84;           /* #435254 CBRE Dark Grey: gradient sheen */
+  --grey: 78 102 105;         /* #4E6669 ramp-600: grey sheen on sections and cards */
+
+  /* Monochromatic ramp built from #012A2D (dark teal → slate → near-white) */
+  --ramp-900: 1 42 45;        /* #012A2D */
+  --ramp-800: 14 53 58;       /* #0E353A */
+  --ramp-700: 38 70 74;       /* #26464A */
+  --ramp-600: 78 102 105;     /* #4E6669 */
+  --ramp-500: 113 131 134;    /* #718386 */
+  --ramp-400: 143 156 158;    /* #8F9C9E */
+  --ramp-200: 199 205 206;    /* #C7CDCE */
+  --ramp-50: 243 244 244;     /* #F3F4F4 */
 }
 
 *,
@@ -51,6 +61,26 @@ body,
   background:
     linear-gradient(155deg, rgb(var(--grey) / 0.55) 0%, transparent 55%),
     rgb(var(--ink));
+}
+
+/* Hero: dark teal top fading to slate, with a glossy light reflection (two soft white layers). */
+.hero-gradient {
+  background:
+    radial-gradient(ellipse 55% 35% at 18% 0%, rgb(255 255 255 / 0.09), transparent 70%),
+    linear-gradient(112deg, transparent 38%, rgb(255 255 255 / 0.045) 50%, transparent 62%),
+    linear-gradient(
+      180deg,
+      rgb(var(--ramp-900)) 0%,
+      rgb(var(--ramp-900)) 32%,
+      rgb(var(--ramp-800)) 46%,
+      rgb(var(--ramp-700)) 66%,
+      rgb(var(--ramp-600)) 84%,
+      rgb(var(--ramp-500)) 100%
+    );
+}
+/* Photo strip under the hero: carries the slate back down to dark teal, so there is no seam. */
+.marquee-gradient {
+  background: linear-gradient(180deg, rgb(var(--ramp-600)) 0%, rgb(var(--ramp-800)) 55%, rgb(var(--ramp-900)) 100%);
 }
 
 .hero-heading {
